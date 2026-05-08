@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="main-container">
+
+    <!-- Left Small Sidebar -->
+    <div class="mini-sidebar">
+      <img src="Assets/logo.png" class="logo" />
+
+      <div class="bottom-icons">
+        <div class="circle-icon">◀</div>
+        <div class="circle-icon">⚙</div>
+      </div>
+    </div>
+
+    <!-- Chat Sidebar -->
+    <div class="chat-sidebar">
+
+      <!-- Recent -->
+      <div class="recent-section">
+        <div class="section-title">
+          <div>
+            <h3>Recent</h3>
+            <p>Chat from your friends 👋</p>
+          </div>
+          <img src="Assets/menu.png" />
+        </div>
+
+        <div class="recent-cards">
+
+          <div class="recent-card active-card">
+            <img src="Assets/avatar1.jpeg" />
+            <div class="card-name">Joseph</div>
+          </div>
+
+          <div class="recent-card">
+            <img src="Assets/avatar2.jpeg" />
+            <div class="card-name">Joseph</div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Chat -->
+      <div class="chat-section">
+
+        <div class="chat-heading">
+          <div>
+            <h2>Chat</h2>
+            <p>Start New Conversation</p>
+          </div>
+
+          <img src="Assets/search.png" class="search-icon" />
+        </div>
+
+        <div class="tabs">
+          <button class="active-tab">Chat</button>
+          <button>Call</button>
+          <button>Contact</button>
+        </div>
+
+        <div class="chat-user active-user">
+          <img src="Assets/avatar1.jpeg" />
+
+          <div class="user-details">
+            <h4>Josephin water</h4>
+            <p>Hi i am josephin. how are yo...</p>
+          </div>
+
+          <div class="user-status">
+            <span>23/11/23</span>
+            <small>Seen</small>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="sidebar-arrow">
+        <button>▼</button>
+      </div>
+
+    </div>
+
+    <!-- Main Chat Area -->
+    <div class="chat-area">
+
+      <!-- Top Header -->
+      <div class="top-header">
+
+        <div class="profile-section">
+          <img src="Assets/avatar1.jpeg" />
+
+          <div>
+            <h4>Josephin water</h4>
+            <span class="online">● Active</span>
+          </div>
+        </div>
+
+        <div class="header-icons">
+          <div class="icon-box">
+            <img src="Assets/search.png" />
+          </div>
+
+          <div class="icon-box">
+            <img src="Assets/call.png" />
+          </div>
+
+          <div class="icon-box">
+            <img src="Assets/video.png" />
+          </div>
+
+          <div class="icon-box">
+            <img src="Assets/more.png" />
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Messages -->
+      <div class="messages-area">
+
+        <div class="message-row right">
+          <div class="message-content">
+            <small>11:40 AM</small>
+            <div class="message received-msg">
+              Hi I am lara,
+            </div>
+          </div>
+
+          <img src="Assets/avatar1.jpeg" class="small-avatar" />
+        </div>
+
+
+        <div class="message-row left">
+          <img src="Assets/avatar1.jpeg" class="small-avatar" />
+
+          <div class="message-group">
+            <h5>Josephin water</h5>
+
+            <div class="message sent-msg">
+              Hi I am Josephin, can you help me to find best chat app?
+            </div>
+
+            <div class="message sent-msg second-msg">
+              it should from elite author
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Input -->
+      <div class="message-input-section">
+
+        <div class="left-input-icons">
+          <div class="round-icon">
+            <img src="Assets/emoji-fill.png" />
+          </div>
+
+          <div class="round-icon">
+            <img src="Assets/plus-fill.png" />
+          </div>
+
+          <div class="round-icon">
+            <img src="Assets/record.png" />
+          </div>
+        </div>
+
+        <input type="text" placeholder="Write your message..." />
+
+        <div class="right-input-icons">
+          <div class="round-icon">
+            <img src="Assets/upload.png" />
+          </div>
+
+          <div class="send-btn">
+            <img src="Assets/send.png" />
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
